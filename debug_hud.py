@@ -2,8 +2,9 @@
 """Diagnose hook execution: write to file, stdout, stderr, and terminal title."""
 import io, json, os, sys
 from datetime import datetime
+from pathlib import Path
 
-LOG = r"C:\Users\USER\.claude\hook_debug.txt"
+LOG = str(Path.home() / ".claude" / "hook_debug.txt")
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
 
 now_str = datetime.now().strftime("%H:%M:%S")

@@ -9,10 +9,11 @@ import re
 import sys
 import time
 from datetime import datetime, timedelta
+from pathlib import Path
 
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding="utf-8")
 
-LOG_FILE     = r"C:\Users\USER\.claude\usage_log.json"
+LOG_FILE     = str(Path.home() / ".claude" / "usage_log.json")
 WINDOW_HOURS = 5
 MAX_MESSAGES = 45
 REFRESH_SECS = 5

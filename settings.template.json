@@ -1,0 +1,21 @@
+{
+  "autoUpdatesChannel": "latest",
+  "theme": "dark",
+  "statusLine": {
+    "type": "command",
+    "command": "python \"~/.claude/statusline.py\""
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"~/.claude/usage_tracker.py\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
