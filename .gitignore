@@ -1,0 +1,29 @@
+# 敏感資料 / Credentials
+.credentials.json
+
+# 對話與執行記錄 / Runtime & history
+history.jsonl
+usage_log.json
+hook_debug.txt
+.last-cleanup
+statusline_debug.json
+
+# Claude Code 系統資料夾 / System directories
+backups/
+cache/
+commands/
+downloads/
+file-history/
+image-cache/
+paste-cache/
+plans/
+plugins/
+projects/
+scripts/
+session-env/
+sessions/
+shell-snapshots/
+telemetry/
+
+# 個人記憶 / Personal memory
+memory/
