@@ -1,6 +1,10 @@
 # Claude Code 個人設定檔
 
+[![GitHub stars](https://img.shields.io/github/stars/yoyoman-1/claude-config?style=social)](https://github.com/yoyoman-1/claude-config/stargazers)
+
 我的 Claude Code 完整配置，包含狀態列、使用量監控工具與自訂行為指令。
+
+> 如果這個專案對你有幫助，歡迎點右上角的 ⭐ Star 支持！
 
 ---
 
