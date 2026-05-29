@@ -27,7 +27,7 @@ python install.py
 | `install.py` | 一鍵安裝腳本，自動複製檔案並更新設定 |
 | `CLAUDE.md` | 自訂 Claude 行為的核心指令（需求分析、逐步開發等規則） |
 | `settings.template.json` | 安全版設定檔範本 |
-| `statusline.py` | 底部狀態列：使用量進度條 + 速率限制倒數 + Usage Reset 時間 |
+| `statusline.py` | 底部狀態列：使用量進度條 + 速率限制倒數 + Usage Reset 時間 + 記憶用量 |
 | `usage_tracker.py` | Stop hook：每次對話結束自動記錄時間戳記 |
 | `usage_monitor.py` | Windows Terminal 側邊欄即時監控（每 5 秒刷新） |
 | `usage_overlay.py` | 右下角常駐 GUI 浮窗（可拖動、右鍵關閉） |
@@ -39,14 +39,15 @@ python install.py
 ## 狀態列預覽
 
 ```
-Pro ● ● ● ● ● ● ○ ○ ○ ○  56%  22m  ↻ 3h06m
-         ^進度條^      ^速率^ ^Usage Reset^
+Pro ● ● ● ● ● ● ○ ○ ○ ○  56%  22m  ↻ 3h06m  🧠 9/200
+         ^進度條^      ^速率^ ^Usage Reset^ ^記憶用量^
 ```
 
 - 進度條：10 格，每格 10% 用量
 - 顏色：綠（<65%）→ 黃（65-85%）→ 紅（>85%）
 - `22m`：本地速率限制視窗倒數
 - `↻ 3h06m`：伺服器 Usage Reset 倒數
+- `🧠 9/200`：MEMORY.md 目前行數 / 上限，方便掌握記憶用量
 
 ---
 
