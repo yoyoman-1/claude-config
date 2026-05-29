@@ -67,14 +67,16 @@ else:
     col = "\033[92m"
 rst = "\033[0m"
 
-# MEMORY.md line count for /app-brain 清理記憶 awareness
+# MEMORY.md line count — search across all project dirs (cross-platform, any username)
 memory_str = ""
 try:
-    memory_path = os.path.join(os.path.dirname(os.path.abspath(__file__)),
-                               "projects", "C--Users-USER", "memory", "MEMORY.md")
-    with open(memory_path, "r", encoding="utf-8") as f:
-        lines = sum(1 for _ in f)
-    memory_str = f" 🧠 {lines}/200"
+    import glob
+    base_dir = os.path.dirname(os.path.abspath(__file__))
+    candidates = glob.glob(os.path.join(base_dir, "projects", "*", "memory", "MEMORY.md"))
+    if candidates:
+        with open(candidates[0], "r", encoding="utf-8") as f:
+            lines = sum(1 for _ in f)
+        memory_str = f" 🧠 {lines}/200"
 except Exception:
     pass
 
