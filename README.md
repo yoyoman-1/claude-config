@@ -25,7 +25,6 @@ python install.py
 | 檔案 | 說明 |
 |------|------|
 | `install.py` | 一鍵安裝腳本，自動複製檔案並更新設定 |
-| `CLAUDE.md` | 自訂 Claude 行為的核心指令（需求分析、逐步開發等規則） |
 | `settings.template.json` | 安全版設定檔範本 |
 | `statusline.py` | 底部狀態列：使用量進度條 + 速率限制倒數 + Usage Reset 時間 + 記憶用量 |
 | `usage_tracker.py` | Stop hook：每次對話結束自動記錄時間戳記 |
