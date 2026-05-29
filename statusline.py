@@ -67,5 +67,16 @@ else:
     col = "\033[92m"
 rst = "\033[0m"
 
+# MEMORY.md line count for /app-brain 清理記憶 awareness
+memory_str = ""
+try:
+    memory_path = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                               "projects", "C--Users-USER", "memory", "MEMORY.md")
+    with open(memory_path, "r", encoding="utf-8") as f:
+        lines = sum(1 for _ in f)
+    memory_str = f" 🧠 {lines}/200"
+except Exception:
+    pass
+
 pct_str = f"{used_pct:.0f}%"
-print(f"{col}Pro {bar} {pct_str}{reset_str}{usage_reset_str}{rst}", end="")
+print(f"{col}Pro {bar} {pct_str}{reset_str}{usage_reset_str}{rst}{memory_str}", end="")
